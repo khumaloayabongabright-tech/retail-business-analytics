@@ -52,6 +52,13 @@ The Power BI dashboard provides an interactive view of retail performance, inclu
 
 Dashboard screenshots are available in the `Screenshots` folder.
 ![Retail Business Analytics Dashboard](Screenshot/01_powerbi_dashboard.png)
+## Python Data Cleaning
+
+![Python Data Cleaning](Screenshot/02_python_data_cleaning.png)
+
+## SQL Business Analysis
+
+![SQL Business Analysis](Screenshot/03_sql_business_analysis.png)
 
 ## Project Structure
 
