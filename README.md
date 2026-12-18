@@ -51,7 +51,7 @@ The project explores:
 The Power BI dashboard provides an interactive view of retail performance, including KPI cards, charts, and filters for exploring different business dimensions.
 
 Dashboard screenshots are available in the `Screenshots` folder.
-![Retail Business Analytics Dashboard](Screenshots/01_powerbi_dashboard.png)
+![Retail Business Analytics Dashboard](Screenshot/01_powerbi_dashboard.png)
 
 ## Project Structure
 
