@@ -1,0 +1,9 @@
+
+USE RetailBusinessAnalytics;
+GO
+
+SELECT
+    COLUMN_NAME,
+    DATA_TYPE
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'cleaned_superstore';
