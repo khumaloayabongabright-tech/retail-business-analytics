@@ -46,6 +46,27 @@ The project explores:
 - Shipping and discount analysis.
 - Identification of loss-making product categories.
 
+## Key Business Findings
+
+Based on the analysis, the following insights were identified:
+
+1. **Regional Performance:** The West region generated the highest sales, contributing approximately 329,674.89 in revenue.
+
+2. **Customer Segments:** The Consumer segment recorded the highest sales, with approximately 539,080.48.
+
+3. **Annual Sales Performance:** 2018 recorded the highest annual sales, reaching approximately 340,403.35.
+
+4. **Profitability:** The Tables subcategory recorded the largest loss, with approximately -8,970.99 in profit.
+
+5. **Overall Performance:** The business generated approximately 1.06 million in total sales and 119,990.65 in total profit.
+
+### Business Recommendations
+
+- Review the profitability of the Tables subcategory to identify possible pricing, discount, or cost issues.
+- Continue monitoring regional sales performance to identify opportunities for growth.
+- Use customer segment insights to improve marketing and sales strategies.
+- Monitor annual sales trends to support better business planning.
+
 ## Dashboard Preview
 
 The Power BI dashboard provides an interactive view of retail performance, including KPI cards, charts, and filters for exploring different business dimensions.
